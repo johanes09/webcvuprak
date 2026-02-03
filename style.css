@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=DM+Sans:wght@400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #efe7dd;
+    font-family: 'DM Sans', sans-serif;
+    color: #2b2b2b;
+}
+
+/* paper texture */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("https://www.transparenttextures.com/patterns/paper-fibers.png");
+    opacity: 0.35;
+    z-index: 0;
+}
+
+/* film grain */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("https://grainy-gradients.vercel.app/noise.svg");
+    opacity: 0.12;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.card {
+    max-width: 950px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    background: #fffaf3;
+    border-radius: 26px;
+    overflow: hidden;
+    box-shadow: 0 50px 100px rgba(120, 90, 60, 0.25);
+    position: relative;
+}
+
+.card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    box-shadow: inset 0 0 140px rgba(120,90,60,0.15);
+    pointer-events: none;
+}
+
+/* SIDEBAR */
+.side {
+    background: #e7dacb;
+    padding: 45px;
+    text-align: center;
+}
+
+.side img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 25px;
+    filter: sepia(0.25) contrast(0.95);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+.side h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.role {
+    color: #c97c5d;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.contact {
+    margin-top: 30px;
+}
+
+.contact p {
+    font-size: 14px;
+    color: #6f6258;
+    margin-bottom: 10px;
+}
+
+/* MAIN CONTENT */
+.content {
+    padding: 55px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: #c97c5d;
+    margin-bottom: 14px;
+}
+
+section p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #3f3a35;
+}
+
+/* DATA DIRI */
+.biodata p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #3f3a35;
+}
+
+.biodata span {
+    display: inline-block;
+    width: 160px;
+    font-weight: 500;
+    color: #7a6f68;
+}
+
+/* PENDIDIKAN */
+.edu {
+    margin-bottom: 18px;
+}
+
+.edu h3 {
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.edu span {
+    font-size: 13px;
+    color: #7a6f68;
+}
+
+/* EXPERIENCE */
+.item h3 {
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.item span {
+    font-size: 13px;
+    color: #7a6f68;
+}
+
+.item p {
+    font-size: 14px;
+}
+
+/* SKILLS */
+.tags span {
+    display: inline-block;
+    margin: 8px 8px 0 0;
+    padding: 6px 16px;
+    border-radius: 20px;
+    background: #e7dacb;
+    font-size: 13px;
+}
+
+/* ANIMASI */
+.fade {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 0.7s ease;
+}
+
+.fade.show {
+    opacity: 1;
+    transform: translateY(0);
+}
